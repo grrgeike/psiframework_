@@ -1,0 +1,2 @@
+/usr/bin/ar qc libokvs_backend.a  CMakeFiles/okvs_backend.dir/ObliviousDictionary.cpp.o
+/usr/bin/ranlib libokvs_backend.a

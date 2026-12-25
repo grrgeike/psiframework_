@@ -1,0 +1,2 @@
+N,N_label,loaded_N,sample_fraction,alpha,p_false,step1_setup_ms,step2_voprf_ms,step2_commit_ms,step3_prescreen_ms,step3_keygen_ms,step4_postprocess_ms,phase1_runtime_ms,p1_encode_ms,p2_encode_ms,extract_verify_ms,ot_interaction_ms,intersection_check,status
+1048576,2^20,1048576,1,0.001,0.01,0.734,20.730,11.848,468.024,0.003,0.046,501.386,27.297,0.051,0.177,16.857,match,ok

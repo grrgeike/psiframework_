@@ -1,0 +1,3 @@
+N,N_label,loaded_N,sample_fraction,alpha,file_alpha_label,p_false,ot_mode,m_F,m_R,phase1_ms,phase2_ms,active_bins_over_mR,full_grid_ot_calls,ot_calls,logical_ot_calls,ot_time_ms,ot_avg_ns,wall_seconds,intersection_check,status
+1048576,2^20,10485,0.01,0.10,0.10,0.01,active,199031,19913,1,28,1986/19913,1274432,127104,127104,27.821,218.881,0.060,match,ok
+1048576,2^20,10485,0.01,0.25,0.25,0.01,active,199031,49753,1,48,4993/49753,3184192,319616,319552,47.003,147.060,0.084,match,ok

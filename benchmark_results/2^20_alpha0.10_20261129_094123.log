@@ -1,0 +1,35 @@
+Loaded 2 parties
+  P1 size=10485, file=/mnt/e/psi_framework_majorrevision/benchmark_results/samples_20261129_094123/10485_0.10_Alice.txt
+  P2 size=10485, file=/mnt/e/psi_framework_majorrevision/benchmark_results/samples_20261129_094123/10485_0.10_Bob.txt
+
+================ PF-MPSI Multi-party Row-Block Commitment ================
+parties=2, n_max=10485, n_min=10485, m_F=199031, m_R=19913, p_false=0.010, alpha=0.100
+lambda=40.000 bits, kappa=128.000 bits
+
+[Commitments]
+P1: Com=10192362023263001182, row_size=103, num_rows=102, row_id_bits=7.000
+P2: Com=14180337101906872007, row_size=103, num_rows=102, row_id_bits=7.000
+
+==== Phase I runtime ====
+Load data                    : 13 ms
+Step1 Setup                  : 0 ms
+Step2 Map                    : 0 ms
+Step2' Tuple-VOPRF           : 0 ms
+Step2'' Row-block commitment : 0 ms
+Step3 Multi-party pre-screen : 1 ms
+Step4 Post-process           : 0 ms
+Phase I runtime              : 1 ms
+
+==== Phase II runtime ====
+All parties encode tokens    : 28 ms
+KOS OT mode                  : active bins
+KOS active bins / m_R       : 1986 / 19913
+KOS OT full-grid transfers  : 1274432
+KOS OT 1-out-of-2 transfers  : 127104
+KOS OT logical selections   : 127104
+KOS OT protocol time         : 27.821 ms
+KOS OT avg per transfer      : 218.881 ns
+P1 match + row verification  : 0 ms
+Phase II runtime             : 28 ms
+
+[OK] Result size matches exact intersection size.

@@ -1,0 +1,40 @@
+Loaded 2 parties
+  P1 size=1048576, file=/mnt/e/psi_framework_majorrevision/EOOPSI_data/2^20_0.1_Alice.txt
+  P2 size=1048576, file=/mnt/e/psi_framework_majorrevision/EOOPSI_data/2^20_0.1_Bob.txt
+
+================ PF-MPSI (Row-Block Commitment Verification) ================
+parties=2, n1=1048576, n2=1048576, m=19904535, p_false=0.010, alpha=0.100
+lambda=40.000 bits, kappa=128 bits
+Com1=6353323135566116373
+Com2=8174103474123678507
+P1 row_size=1024, num_rows=1024, row_id_bits=10.000
+P2 row_size=1024, num_rows=1024, row_id_bits=10.000
+
+==== Phase I ====
+Step1 Setup: 0.011 ms
+Step2 Map+Tuple-VOPRF: 21.385 ms
+Step2'' Row-block commitment: 10.462 ms
+Step3 Pre-screen (S): 436.062 ms
+Step3' KeyGen (S): 0.003 ms
+Step4 Post-process: 1.378 ms
+Filter runtime: 469.302 ms
+
+==== Phase II ====
+Encoder model: P1=PaXoS+OT; P2...Pl=modeled MLE tags (H64/SplitMix64)
+P1 encode tokens T': 228.698 ms
+P1 PaXoS slot solve: 20.204 ms
+P1 active-bin selection: 1.336 ms
+P2 encode tokens T : 1.661 ms
+P1 OT setup/transfer wrapper (excluding interaction): 4.219 ms
+P1 extract I + verify: 41.119 ms
+OT protocol: libOTe-SoftSpokenOT-4-Malicious
+OT interaction time: 200.345 ms
+OT logical choices: 7160328
+OT active bins: 198898
+P1 mask placement after OT: 1.415 ms
+P1 tag generation after OT: 1.054 ms
+Refine encode critical path (max): 228.698 ms
+Refine runtime: 269.817 ms
+Total runtime: 739.119 ms
+
+[OK] Result size matches exact intersection size.

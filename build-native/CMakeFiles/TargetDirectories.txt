@@ -1,0 +1,6 @@
+/mnt/e/psi_framework_majorrevision/build-native/CMakeFiles/rebuild_cache.dir
+/mnt/e/psi_framework_majorrevision/build-native/CMakeFiles/edit_cache.dir
+/mnt/e/psi_framework_majorrevision/build-native/CMakeFiles/pf_mpsi_majorrevision.dir
+/mnt/e/psi_framework_majorrevision/build-native/CMakeFiles/pf_mpsi.dir
+/mnt/e/psi_framework_majorrevision/build-native/CMakeFiles/generateRandomData.dir
+/mnt/e/psi_framework_majorrevision/build-native/CMakeFiles/okvs_backend.dir

@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/mnt/e/psi_framework_majorrevision/generateRandomData.cpp
+openssl/rand.h
+-
+filesystem
+-
+fstream
+-
+iomanip
+-
+iostream
+-
+sstream
+-
+string
+-
+unordered_set
+-
+vector
+-
+cmath
+-
+

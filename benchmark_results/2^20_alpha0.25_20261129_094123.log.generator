@@ -1,0 +1,10 @@
+Generating datasets
+  N       = 10485
+  alpha   = 0.25
+  kappa   = 128 bits
+  output  = /mnt/e/psi_framework_majorrevision/benchmark_results/samples_20261129_094123
+Done
+  Alice: /mnt/e/psi_framework_majorrevision/benchmark_results/samples_20261129_094123/10485_0.25_Alice.txt (10485 items)
+  Bob:   /mnt/e/psi_framework_majorrevision/benchmark_results/samples_20261129_094123/10485_0.25_Bob.txt (10485 items)
+  True intersection: 2621 elements
+  Prefixes: intersection ratio preserved within 1/N rounding

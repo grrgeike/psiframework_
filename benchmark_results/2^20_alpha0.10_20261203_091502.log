@@ -1,0 +1,38 @@
+Loaded 2 parties
+  P1 size=10485, file=/mnt/e/psi_framework_majorrevision/benchmark_results/samples_20261203_091502/2^20_alpha0.10/10485_0.10_Alice.txt
+  P2 size=10485, file=/mnt/e/psi_framework_majorrevision/benchmark_results/samples_20261203_091502/2^20_alpha0.10/10485_0.10_Bob.txt
+
+================ PF-MPSI (Row-Block Commitment Verification) ================
+parties=2, n1=10485, n2=10485, m=199031, p_false=0.010, alpha=0.100
+lambda=40.000 bits, kappa=128 bits
+Com1=13700806412493757047
+Com2=2466423841867275714
+P1 row_size=103, num_rows=102, row_id_bits=7.000
+P2 row_size=103, num_rows=102, row_id_bits=7.000
+
+==== Phase I ====
+Step1 Setup: 0.310 ms
+Step2 Map+Tuple-VOPRF: 0.945 ms
+Step2'' Row-block commitment: 0.470 ms
+Step3 Pre-screen (S): 1.307 ms
+Step3' KeyGen (S): 0.002 ms
+Step4 Post-process: 0.006 ms
+Filter runtime: 3.040 ms
+
+==== Phase II ====
+Encoder model: P1=PaXoS+OT; P2...Pl=modeled MLE tags (H64/SplitMix64)
+P1 encode tokens T': 28.531 ms
+P1 PaXoS slot solve: 0.155 ms
+P1 active-bin selection: 0.003 ms
+P2 encode tokens T : 0.048 ms
+P1 OT setup/transfer wrapper (excluding interaction): 8.539 ms
+P1 extract I + verify: 0.110 ms
+OT protocol: libOTe-SoftSpokenOT-4-Malicious
+OT interaction time: 19.816 ms
+P1 mask placement after OT: 0.009 ms
+P1 tag generation after OT: 0.003 ms
+Refine encode critical path (max): 28.531 ms
+Refine runtime: 28.642 ms
+Total runtime: 31.682 ms
+
+[OK] Result size matches exact intersection size.

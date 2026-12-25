@@ -1,0 +1,18 @@
+Loaded 2 parties
+  P1 size=1048576, file=/mnt/e/psi_framework_majorrevision/EOOPSI_data/2^20_0.001_Alice.txt
+  P2 size=1048576, file=/mnt/e/psi_framework_majorrevision/EOOPSI_data/2^20_0.001_Bob.txt
+
+================ PF-MPSI (Row-Block Commitment Verification) ================
+parties=2, n1=1048576, n2=1048576, m=19904535, p_false=0.010, alpha=0.001
+lambda=40.000 bits, kappa=128 bits
+Com1=8678129626037878599
+Com2=6675693976044173979
+P1 row_size=1024, num_rows=1024, row_id_bits=10.000
+P2 row_size=1024, num_rows=1024, row_id_bits=10.000
+
+==== Runtime summary (all subtasks included) ====
+Filter runtime: 539.309 ms
+Refine runtime: 86.579 ms
+Total runtime: 625.888 ms
+
+[OK] Result size matches exact intersection size.

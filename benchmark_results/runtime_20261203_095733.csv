@@ -1,0 +1,2 @@
+N,N_label,loaded_N,sample_fraction,alpha,p_false,filter_s,refine_s,total_s,alice_encode_ms,bob_encode_ms,ot_interaction_ms,ot_protocol,intersection_check,status
+1048576,2^20,1048576,1,0.001,0.01,0.486,0.087,0.573,86.738,0.050,20.826,softspoken4,match,ok

@@ -1,0 +1,9 @@
+N,N_label,loaded_N,sample_fraction,alpha,p_false,filter_s,refine_s,total_s,alice_encode_ms,bob_encode_ms,ot_interaction_ms,ot_protocol,intersection_check,status
+1048576,2^20,1048576,1,0.001,0.01,0.466,0.028,0.494,27.545,0.046,20.643,softspoken4,match,ok
+1048576,2^20,1048576,1,0.01,0.01,0.494,0.040,0.533,37.828,0.206,33.033,softspoken4,match,ok
+1048576,2^20,1048576,1,0.05,0.01,0.599,0.148,0.747,128.456,1.172,111.239,softspoken4,match,ok
+1048576,2^20,1048576,1,0.10,0.01,0.469,0.270,0.739,228.698,1.661,200.345,softspoken4,match,ok
+1048576,2^20,1048576,1,0.15,0.01,,,,,,,,missing,missing
+1048576,2^20,1048576,1,0.20,0.01,0.705,0.572,1.277,461.865,4.005,361.172,softspoken4,match,ok
+1048576,2^20,1048576,1,0.25,0.01,,,,,,,,missing,missing
+1048576,2^20,1048576,1,0.30,0.01,0.593,0.739,1.331,624.297,5.465,468.150,softspoken4,match,ok
